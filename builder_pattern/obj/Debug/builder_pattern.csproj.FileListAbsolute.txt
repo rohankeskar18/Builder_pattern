@@ -1,0 +1,6 @@
+C:\Users\Admin\source\repos\builder_pattern\builder_pattern\bin\Debug\builder_pattern.pdb
+C:\Users\Admin\source\repos\builder_pattern\builder_pattern\obj\Debug\builder_pattern.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\builder_pattern\builder_pattern\obj\Debug\builder_pattern.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\builder_pattern\builder_pattern\obj\Debug\builder_pattern.pdb
+C:\Users\Admin\source\repos\builder_pattern\builder_pattern\bin\Debug\builder_pattern.exe
+C:\Users\Admin\source\repos\builder_pattern\builder_pattern\obj\Debug\builder_pattern.exe
